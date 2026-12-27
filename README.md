@@ -10,7 +10,7 @@
 
 ---
 
-### ⚡ About Me
+### ⚡ About Me 
 I'm a **MCA Candidate** (with a BCA background), building at the intersection of robust full-stack engineering and intelligent **Generative AI / Agentic** workflows.
 
 - 🔭 **Current Focus:** Full-Stack Web Development, RAG Architectures, and Autonomous Agentic AI.
@@ -19,7 +19,7 @@ I'm a **MCA Candidate** (with a BCA background), building at the intersection of
 
 ---
 
-### 💻 Tech Stack & Tools
+### 💻 Tech Stack & Tools 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,express,mongodb,tailwind,docker,git,github,vscode,vercel,postman&perline=8" />
 </div>
