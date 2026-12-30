@@ -11,7 +11,7 @@
 ---
 
 ### ⚡ About Me 
-I'm a **MCA Candidate** (with a BCA background), building at the intersection of robust full-stack engineering and intelligent **Generative AI / Agentic** workflows.
+I'm a **MCA Candidate** (with a BCA background), building at the intersection of robust full-stack engineering and intelligent **Generative AI / Agentic** workflows for full stack systems.
 
 - 🔭 **Current Focus:** Full-Stack Web Development, RAG Architectures, and Autonomous Agentic AI.
 - 🧠 **Daily Grind:** Data Structures & Algorithms, System Optimization, and Core CS Fundamentals.
